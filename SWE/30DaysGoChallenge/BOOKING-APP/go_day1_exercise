@@ -1,0 +1,72 @@
+Exercise 1: Modify the program to print three separate lines:
+
+Your name
+Your current role or the role you're working toward
+How many servers or cloud resources you currently manage (even a rough number)
+
+Answer
+package main
+
+import "fmt"
+
+func main() {
+   fmt.Println("Your Name: Samuel Nartey")
+   fmt.Println("current Role: DevOps Engineer")
+   fmt.Println("Number of servers or cloud resources currently managed: 10")
+} 
+
+Exercise 2 : Write a program that declares four variables describing a server you manage (or an imaginary one):
+
+Its hostname (string)
+Its port (int)
+Whether it's currently running (bool)
+Its current memory usage as a percentage (float64)
+
+Then print all four using fmt.Println.
+
+Answer
+package main
+
+import "fmt"
+
+func main() {
+  var serverHostname string = "ec2"
+  var portNumber int = 88
+  var isRunning bool = false
+  var memoryUsage float64 = 80.0
+
+
+  fmt.Println("Hostname:", serverHostname)  
+  fmt.Println("Port", portNumber)
+  fmt.Println("Running", isRunning)
+  fmt.Println("Memory usage", memoryUsage)
+}
+
+Day 1 Mini Project: "Hello, DevOps World"
+Write a program that:
+
+Stores your name in a variable
+Stores your role in a variable
+Stores your server count in a variable
+Stores your company's AWS region as a constant
+Stores a version number for this "tool" as a constant
+
+Answer
+
+package main
+
+import "fmt"
+
+func main() {
+   name := "Samuel Nartey"
+   role := "DevOps Engineer"
+   ServerCount := 3
+   const AWSRegion = "eu-west-1"
+   const VersionNumber = 2.0
+
+   fmt.Println("Name:", name)
+   fmt.Println("Role:", role)
+   fmt.Println("Server Count:", ServerCount)
+   fmt.Println("Region:", AWSRegion)
+   fmt.Println("version number:", VersionNumber)
+}
