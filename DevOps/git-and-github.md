@@ -1,5 +1,8 @@
 # My Git Games compilations;
 https://gitbybit.com/
+https://youtu.be/e9lnsKot_SQ?si=TDhReQR0aCA2Kd4C
+https://kodekloud.com/studio/labs/git/
+https://learngitbranching.js.org/
 
 # Git for DevOps: 10-Level Hands-On Mastery Track
 
